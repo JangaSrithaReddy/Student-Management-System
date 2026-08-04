@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🎓 Student Management System</h1>
+</header>
+
+<nav>
+    <a href="index.html">Dashboard</a>
+    <a href="students.html">Students</a>
+    <a href="add-student.html">Add Student</a>
+</nav>
+
+<div class="container">
+
+    <h2>Student List</h2>
+
+    <table id="studentTable">
+
+        <thead>
+
+        <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Edit</th>
+    <th>Delete</th>
+</tr>
+
+        </thead>
+
+        <tbody id="studentBody">
+
+        </tbody>
+
+    </table>
+
+</div>
+<!-- Edit Student Modal -->
+
+<div id="editModal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2>Edit Student</h2>
+
+        <input type="hidden" id="editId">
+
+        <input type="text"
+               id="editName"
+               placeholder="Student Name">
+
+        <input type="email"
+               id="editEmail"
+               placeholder="Student Email">
+
+        <input type="text"
+               id="editPhone"
+               placeholder="Phone Number">
+
+        <button onclick="updateStudent()">
+            Update Student
+        </button>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
